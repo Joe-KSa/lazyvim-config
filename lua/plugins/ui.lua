@@ -96,7 +96,7 @@ return {
     -- requires = { "nvim-tree/nvim-web-devicons", opt = true }, -- Optional dependency for icons
     opts = {
       options = {
-        theme = "gentleman-kanagawa-blur", -- Set the theme for lualine
+        theme = "auto", -- Set the theme for lualine
         icons_enabled = true, -- Enable icons in the statusline
         section_separators = { left = "░▒▓", right = "▓▒░" },
       },

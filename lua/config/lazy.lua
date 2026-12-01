@@ -92,5 +92,6 @@ require("lazy").setup({
   },
 })
 
---Load theme
-vim.cmd("colorscheme gentleman-kanagawa-blur")
+-- Load theme (cambia el tema SOLO en lua/config/theme.lua)
+local ok, theme = pcall(require, "config.theme")
+vim.cmd("colorscheme " .. (ok and theme or "tokyonight"))

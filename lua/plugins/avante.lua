@@ -77,7 +77,6 @@ return {
       hints = { enabled = false },
       windows = {
         position = "left", -- the position of the sidebar
-        wrap = true, -- similar to vim.o.wrap
         width = 30, -- default % based on available width
         sidebar_header = {
           enabled = true,
@@ -131,13 +130,6 @@ return {
             use_absolute_path = true,
           },
         },
-      },
-      {
-        "MeanderingProgrammer/render-markdown.nvim",
-        opts = {
-          file_types = { "markdown", "Avante" },
-        },
-        ft = { "markdown", "Avante" },
       },
     },
     config = function(_, opts)
