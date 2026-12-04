@@ -9,6 +9,13 @@ return {
       ["<C-x>"] = { "show" },
       ["<C-Space>"] = { "show" },
     },
+    completion = {
+      menu = { border = "none" },
+      documentation = {
+        auto_show = true,
+        window = { border = "rounded" },
+      },
+    },
     sources = {
       default = {
         "lsp", -- autocompletado de LSP (React/TS/Angular/Nix)
